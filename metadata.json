@@ -1,0 +1,5 @@
+{
+  "name": "Retro Pocket Fighter",
+  "description": "A retro-styled handheld console simulator running a functional fighting game. Features a realistic XMB (Cross Media Bar) dashboard, game loading sequences, and AI-powered opponent taunts.",
+  "requestFramePermissions": []
+}
